@@ -5,35 +5,164 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0f172a;
+            --bg-accent: #111827;
+            --card: #0b1220;
+            --text: #e5e7eb;
+            --muted: #94a3b8;
+            --brand: #22d3ee;
+            --brand-2: #38bdf8;
+            --shadow: 0 20px 60px rgba(2, 6, 23, 0.45);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+            color: var(--text);
+            background:
+                radial-gradient(1200px 600px at 10% -10%, rgba(34, 211, 238, 0.2), transparent 60%),
+                radial-gradient(900px 500px at 90% 10%, rgba(56, 189, 248, 0.18), transparent 60%),
+                linear-gradient(180deg, var(--bg), var(--bg-accent));
+            min-height: 100vh;
+            padding: 48px 20px;
+        }
+
+        .shell {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid rgba(148, 163, 184, 0.15);
+            border-radius: 24px;
+            padding: 36px;
+            box-shadow: var(--shadow);
+            backdrop-filter: blur(6px);
+        }
+
+        header {
+            margin-bottom: 28px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 12px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--brand);
+            background: rgba(34, 211, 238, 0.12);
+        }
+
+        h1 {
+            font-size: clamp(28px, 4vw, 40px);
+            margin: 16px 0 10px;
+            line-height: 1.2;
+        }
+
+        .updated {
+            color: var(--muted);
+            margin: 0;
+        }
+
+        section {
+            padding: 22px 0;
+            border-top: 1px solid rgba(148, 163, 184, 0.12);
+        }
+
+        section:first-of-type {
+            border-top: none;
+            padding-top: 0;
+        }
+
+        h2 {
+            font-size: 20px;
+            margin: 0 0 12px;
+            color: var(--brand-2);
+        }
+
+        p {
+            margin: 0;
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        .note {
+            margin-top: 12px;
+            color: var(--muted);
+        }
+
+        .contact {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 12px;
+            padding: 10px 16px;
+            border-radius: 12px;
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid rgba(148, 163, 184, 0.18);
+            color: var(--text);
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 28px 16px;
+            }
+
+            .card {
+                padding: 24px;
+            }
+        }
+    </style>
 </head>
 
 <body>
-    <header>
-        <h1>Privacy Policy for 'Roommate XOXO' iOS Application</h1>
-        <p>Last Updated: 1 Feb 2026</p>
-    </header>
+    <div class="shell">
+        <div class="card">
+            <header>
+                <span class="eyebrow">Privacy Policy</span>
+                <h1>Privacy Policy for 'Tic Tac Toe BLE' Mobile Application</h1>
+                <p class="updated">Last Updated: 1 Feb 2026</p>
+            </header>
 
-    <section>
-        <h2>1. Information We Collect</h2>
-        <p>We do not collect any personal information from users of our 'Roommate XOXO'. We respect your privacy and do not gather or store any personal data.</p>
-    </section>
+            <section>
+                <h2>1. Information We Collect</h2>
+                <p>We do not collect any personal information from users of our 'Tic Tac Toe BLE'. We respect your privacy and do not gather or store any personal data.</p>
+            </section>
 
-    <section>
-        <h2>2. Permissions</h2>
-        <p>The Roommate XOXO app requires Bluetooth access to enable specific Bluetooth-related functionality.</br></br>
-            <b>Bluetooth:</b> Allows the app to connect with nearby Bluetooth-enabled devices to support Bluetooth-based features and functionality.</br>
-        </p>
-    </section>
+            <section>
+                <h2>2. Permissions</h2>
+                <p>The Tic Tac Toe BLE app requires Bluetooth access to enable specific Bluetooth-related functionality.</p>
+                <p class="note"><b>Bluetooth:</b> Allows the app to connect with nearby Bluetooth-enabled devices to support Bluetooth-based features and functionality.</p>
+            </section>
 
-    <section>
-        <h2>3. Updates and Data Security</h2>
-        <p>We may release updates to improve the app's functionality or address issues. These updates do not compromise your privacy or require additional data collection.</p>
-    </section>
+            <section>
+                <h2>3. Updates and Data Security</h2>
+                <p>We may release updates to improve the app's functionality or address issues. These updates do not compromise your privacy or require additional data collection.</p>
+            </section>
 
-    <section>
-        <h2>4. Contact Us</h2>
-        <p>If you have any questions or concerns about our privacy practices or the app, please contact us at iosapppublisher@gmail.com.</p>
-    </section>
+            <section>
+                <h2>4. Contact Us</h2>
+                <p>If you have any questions or concerns about our privacy practices or the app, please contact us.</p>
+                <div class="contact">
+                    iosapppublisher@gmail.com
+                </div>
+            </section>
+        </div>
+    </div>
 </body>
 
 </html>
