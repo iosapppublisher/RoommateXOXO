@@ -4,22 +4,152 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy</title>
+    <title>Support</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0f172a;
+            --bg-accent: #111827;
+            --card: #0b1220;
+            --text: #e5e7eb;
+            --muted: #94a3b8;
+            --brand: #22d3ee;
+            --brand-2: #38bdf8;
+            --shadow: 0 20px 60px rgba(2, 6, 23, 0.45);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+            color: var(--text);
+            background:
+                radial-gradient(1200px 600px at 10% -10%, rgba(34, 211, 238, 0.2), transparent 60%),
+                radial-gradient(900px 500px at 90% 10%, rgba(56, 189, 248, 0.18), transparent 60%),
+                linear-gradient(180deg, var(--bg), var(--bg-accent));
+            min-height: 100vh;
+            padding: 48px 20px;
+        }
+
+        .shell {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid rgba(148, 163, 184, 0.15);
+            border-radius: 24px;
+            padding: 36px;
+            box-shadow: var(--shadow);
+            backdrop-filter: blur(6px);
+        }
+
+        header {
+            margin-bottom: 28px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 12px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--brand);
+            background: rgba(34, 211, 238, 0.12);
+        }
+
+        h1 {
+            font-size: clamp(28px, 4vw, 40px);
+            margin: 16px 0 10px;
+            line-height: 1.2;
+        }
+
+        .updated {
+            color: var(--muted);
+            margin: 0;
+        }
+
+        section {
+            padding: 22px 0;
+            border-top: 1px solid rgba(148, 163, 184, 0.12);
+        }
+
+        section:first-of-type {
+            border-top: none;
+            padding-top: 0;
+        }
+
+        h2 {
+            font-size: 20px;
+            margin: 0 0 12px;
+            color: var(--brand-2);
+        }
+
+        p {
+            margin: 0;
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        .note {
+            margin-top: 12px;
+            color: var(--muted);
+        }
+
+        .contact-grid {
+            display: grid;
+            gap: 12px;
+            margin-top: 16px;
+        }
+
+        .contact-item {
+            padding: 12px 16px;
+            border-radius: 12px;
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid rgba(148, 163, 184, 0.18);
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 28px 16px;
+            }
+
+            .card {
+                padding: 24px;
+            }
+        }
+    </style>
 </head>
 
 <body>
-    <header>
-        <h1>Support Information for 'Roommate XOXO' iOS Application</h1>
-        <p>Last Updated: 1 Feb 2026</p>
-    </header>
+    <div class="shell">
+        <div class="card">
+            <header>
+                <span class="eyebrow">Support</span>
+                <h1>Support Information for 'Tic Tac Toe BLE' Mobile Application</h1>
+                <p class="updated">Last Updated: 1 Feb 2026</p>
+            </header>
 
-    <section>
-        <h2>Support Information</h2>
-        <p>If you have any questions, concerns, or require assistance related to our 'Roommate XOXO' iOS application or its privacy policy, please don't hesitate to reach out to us.</p>
-        <p><b>Contact Email:</b> iosapppublisher@gmail.com</p>
-        <p><b>Contact Phone:</b> +918882849667</p>
-        <p><b>Postal Address:</b> Varanasi, India</p>
-    </section>
+            <section>
+                <h2>Support Information</h2>
+                <p>If you have any questions, concerns, or require assistance related to our 'Tic Tac Toe BLE' iOS application or its privacy policy, please don't hesitate to reach out to us.</p>
+                <div class="contact-grid">
+                    <div class="contact-item"><b>Contact Email:</b> iosapppublisher@gmail.com</div>
+                    <div class="contact-item"><b>Contact Phone:</b> +918882849667</div>
+                    <div class="contact-item"><b>Postal Address:</b> Varanasi, India</div>
+                </div>
+            </section>
+        </div>
+    </div>
 </body>
 
 </html>
